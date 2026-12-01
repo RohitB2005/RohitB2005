@@ -46,7 +46,7 @@
 </g>
 <rect x="0" y="368" width="846" height="32" fill="url(#water)"/>
 <g mask="url(#rm)" opacity="0.38"><use href="#city" xlink:href="#city" transform="translate(0 736) scale(1 -1)"/></g>
-<text class="meta" x="16" y="388">Nov 2025</text><text class="meta" x="830" y="388" text-anchor="end">Nov 2026</text><text class="meta" x="423" y="388" text-anchor="middle">My last 12 months on GitHub: one building per week, one lit window per contribution</text>
+<text class="meta" x="16" y="388">Nov 2025</text><text class="meta" x="830" y="388" text-anchor="end">Dec 2026</text><text class="meta" x="423" y="388" text-anchor="middle">My last 12 months on GitHub: one building per week, one lit window per contribution</text>
 <rect x="0" y="368" width="846" height="0.8" fill="#FFFFFF" opacity="0.5"/>
 </g>
 </svg>
